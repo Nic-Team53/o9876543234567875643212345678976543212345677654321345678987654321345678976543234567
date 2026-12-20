@@ -1,8 +1,8 @@
 {
   "version": "1.1.4",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
-  "sha256": "62375963b8309d318706782ac08190db521bcbebbcdb438112bd611ba980d203",
-  "desc": "update data base",
+  "sha256": "770fc6f6c484206bb2f729d4c19c783d54f48df7d2e798076ec9ba94c6020a18",
+  "desc": "add config with app",
 
 
   "cam": {
