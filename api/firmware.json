@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
-  "sha256": "770fc6f6c484206bb2f729d4c19c783d54f48df7d2e798076ec9ba94c6020a18",
-  "desc": "add config with app",
+  "sha256": "19231d601507b045a3c942dd571ae42827cfd8af0134810f3d6a58816e343619",
+  "desc": "fix music",
 
 
   "cam": {
