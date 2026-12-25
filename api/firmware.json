@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
   "sha256": "b1c1cc84e03ee09a41b97aa6765ad7c62a143d1bf47ebf66309a808e3cb28607",
   "desc": "fix reset pin code",
