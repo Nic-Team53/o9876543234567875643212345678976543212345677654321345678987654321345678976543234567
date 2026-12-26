@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.0",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
   "sha256": "996d5e4b28ac741fb1de9e636ca821c0eb240eb535206cdf050de5b68d4e2ee2",
   "desc": "fix parental control",
