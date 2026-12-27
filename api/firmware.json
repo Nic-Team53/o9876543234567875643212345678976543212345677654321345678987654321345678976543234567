@@ -1,8 +1,8 @@
 {
   "version": "1.2.0",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
-  "sha256": "996d5e4b28ac741fb1de9e636ca821c0eb240eb535206cdf050de5b68d4e2ee2",
-  "desc": "fix parental control",
+  "sha256": "34f4d6d3b3cd9e995d3d14ac82e83b064512957e8b3065b676e3468e96b30456",
+  "desc": "add off lcd and more fix",
 
 
   "cam": {
