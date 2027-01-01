@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "2.0.1",
   "bin": "https://raw.githubusercontent.com/Nic-Team53/o9876543234567875643212345678976543212345677654321345678987654321345678976543234567/refs/heads/main/firmware/NMP.ino.bin",
-  "sha256": "34f4d6d3b3cd9e995d3d14ac82e83b064512957e8b3065b676e3468e96b30456",
-  "desc": "add off lcd and more fix",
+  "sha256": "556fddd1c019db7c63b48d7b42ea78573c9e2f6fef4977a8ffeb7a3d987b444b",
+  "desc": "AM ADAUGAT COPERTA LA APP MUZICA SI SORTARE PE AUTORI",
 
 
   "cam": {
